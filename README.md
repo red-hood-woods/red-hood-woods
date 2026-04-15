@@ -16,6 +16,5 @@ Hey~ I'm Alice!~
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
-[![](https://komarev.com/ghpvc/?username=red-hood-woods&icon=0&color=11)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=red-hood-woods&icon=0&color=green)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
